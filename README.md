@@ -1,32 +1,40 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=32&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=UNIVERSITY+MANAGEMENT+SYSTEM;WELCOME+TO+THE+STUDENT+PORTAL;POWERED+BY+JAVA+%26+OOP" width="100%"/>
-
-<h3>🎓 THE SMART UNIVERSITY EXPERIENCE</h3>
-
-<p>
-A modern academic management system built using Java and Object-Oriented Programming.
-</p>
-
-<img src="https://img.shields.io/badge/JAVA-EDUCATION-orange?style=for-the-badge&logo=openjdk"/>
-<img src="https://img.shields.io/badge/STATUS-ACADEMIC_PROJECT-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OOP-IMPLEMENTED-purple?style=for-the-badge"/>
+<img src="assets/university-campus.gif" width="100%" alt="Animated University Campus"/>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:7C3AED,100:06B6D4&height=5&section=header" width="100%"/>
+# 🎓 UNIVERSITY MANAGEMENT SYSTEM
+
+### THE DIGITAL CAMPUS EXPERIENCE
+
+<p>
+A modern academic management system built with Java and Object-Oriented Programming.
+</p>
+
+<img src="https://img.shields.io/badge/JAVA-17%2B-orange?style=for-the-badge&logo=openjdk"/>
+<img src="https://img.shields.io/badge/OBJECT--ORIENTED-PROGRAMMING-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROJECT-ACADEMIC-06B6D4?style=for-the-badge"/>
+
+<br><br>
+
+**EXPLORE • LEARN • CODE • GROW**
 
 </div>
 
-# 🏫 Welcome to Campus
+---
 
-Imagine a digital campus where students, courses, learning materials, and academic activities come together in one system.
+# 🏫 Welcome to Our Digital Campus
 
-This project demonstrates a simplified University Course Management System using Java.
+Imagine a university where students can explore courses, access learning materials, enroll in academic programs, and manage their educational journey.
+
+Welcome to our University Management System!
+
+This project demonstrates how Java and Object-Oriented Programming can be used to represent a university environment.
 
 ---
 
-# 👨‍💻 Meet Our Computer Science Students
+# 👨‍💻 MEET OUR STUDENTS
 
 <div align="center">
 
@@ -34,35 +42,43 @@ This project demonstrates a simplified University Course Management System using
 <tr>
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Wajidullah&backgroundColor=b6e3f4" width="120"/>
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Wajidullah&backgroundColor=b6e3f4" width="150"/>
 
 ### Wajidullah Safi
 
 `FA25-BCS-120`
 
-🎓 Graduate Student
+💻 Male Student
+
+Computer Science
 
 </td>
+
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=John&backgroundColor=c0aede" width="120"/>
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Faria&backgroundColor=c0aede" width="150"/>
 
-### John
+### Faria Khan
 
 `E101`
 
-🌍 Exchange Student
+👩‍💻 Female Student
+
+Computer Science
 
 </td>
+
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Ali&backgroundColor=d1d4f9" width="120"/>
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Aania&backgroundColor=d1d4f9" width="150"/>
 
-### Ali
+### Aania Khan
 
 `U101`
 
-🎒 Undergraduate Student
+👩‍💻 Female Student
+
+Computer Science
 
 </td>
 </tr>
@@ -72,90 +88,104 @@ This project demonstrates a simplified University Course Management System using
 
 ---
 
-# 📊 University Dashboard
+# 📊 THE UNIVERSITY DASHBOARD
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center">
 
-<h1>👨‍🎓 03</h1>
+# 👨‍🎓 03
 
-**Students**
-
-</td>
-<td align="center" width="25%">
-
-<h1>📚 01</h1>
-
-**Course**
+**STUDENTS**
 
 </td>
-<td align="center" width="25%">
+<td align="center">
 
-<h1>📖 03</h1>
+# 📚 01
 
-**Modules**
+**COURSE**
 
 </td>
-<td align="center" width="25%">
+<td align="center">
 
-<h1>📝 03</h1>
+# 📖 03
 
-**Material Types**
+**MODULES**
+
+</td>
+<td align="center">
+
+# 📝 03
+
+**MATERIAL TYPES**
 
 </td>
 </tr>
 </table>
 
-<sub>Sample records created in the Java main method.</sub>
+<sub>Sample data represented by the Java demonstration program.</sub>
 
 </div>
 
-# 🎓 Student Management Portal
+---
 
-| Student Type | Grade Calculation | Academic System |
-|:---|:---|:---|
-| 🎒 Undergraduate | 40% Coursework + 60% Exam | Active |
-| 🎓 Graduate | Coursework + Exam + Thesis Defense | Active |
-| 🌍 Exchange | Pass / Fail | Active |
+# 🎒 STUDENT MANAGEMENT CENTER
 
-# 📚 Explore Your Courses
+| Student Category | Academic Evaluation |
+|:---|:---|
+| 🎓 Undergraduate | 40% Coursework + 60% Exam |
+| 🔬 Graduate | Coursework + Exam + Thesis Defense |
+| 🌍 Exchange | Pass / Fail |
+
+Each student category has its own implementation of the grade calculation method.
+
+---
+
+# 🏛️ EXPLORE THE ACADEMIC CAMPUS
 
 <div align="center">
 
-## 💻 CS301 — Object Oriented Programming
+## 💻 CS301 — OBJECT ORIENTED PROGRAMMING
 
-`COURSE MANAGEMENT PORTAL`
+<img src="https://img.shields.io/badge/COURSE-CS301-2563EB?style=for-the-badge"/>
 
 </div>
 
 <table>
 <tr>
-<td width="33%" align="center">
+<td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/MODULE-01-2563EB?style=for-the-badge"/>
+# 📘
 
-### 📘 Introduction to OOP
+### MODULE 01
+
+**Introduction to OOP**
 
 Fundamental programming concepts.
 
 </td>
-<td width="33%" align="center">
 
-<img src="https://img.shields.io/badge/MODULE-02-7C3AED?style=for-the-badge"/>
+<td align="center" width="33%">
 
-### 🔄 Inheritance & Polymorphism
+# 🔄
+
+### MODULE 02
+
+**Inheritance & Polymorphism**
 
 Understanding reusable code and dynamic behavior.
 
 </td>
-<td width="33%" align="center">
 
-<img src="https://img.shields.io/badge/MODULE-03-0891B2?style=for-the-badge"/>
+<td align="center" width="33%">
 
-### 🧩 Composition & Aggregation
+# 🧩
+
+### MODULE 03
+
+**Composition & Aggregation**
 
 Understanding object relationships.
 
@@ -163,116 +193,118 @@ Understanding object relationships.
 </tr>
 </table>
 
-# 🧑‍🏫 Digital Learning Center
+---
+
+# 🖥️ COMPUTER SCIENCE LEARNING CENTER
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-
-<h1>📕</h1>
-
-### Textbooks
-
-**Learning Resources**
-
-Books and author information.
-
-</td>
-<td align="center" width="33%">
-
-<h1>🎬</h1>
-
-### Video Lectures
-
-**Visual Learning**
-
-Video URLs and duration.
-
-</td>
-<td align="center" width="33%">
-
-<h1>📋</h1>
-
-### Assignments
-
-**Student Activities**
-
-Assignment deadlines.
-
-</td>
-</tr>
-</table>
+| 📕 TEXTBOOKS | 🎬 VIDEO LECTURES | 📝 ASSIGNMENTS |
+|:---:|:---:|:---:|
+| Reading materials | Video resources | Deadlines |
+| Author information | Video duration | Academic tasks |
 
 </div>
 
-# ⚙️ How Does the System Work?
+---
+
+# ⚙️ HOW OUR SYSTEM WORKS
 
 <div align="center">
 
 ```mermaid
 flowchart TD
-    A["🏫 University System"] --> B["👨‍🎓 Student Management"]
+    A["🏫 University Management System"]
+
+    A --> B["👨‍🎓 Student Management"]
     A --> C["📚 Course Management"]
-    B --> D["🎓 Undergraduate"]
-    B --> E["🔬 Graduate"]
-    B --> F["🌍 Exchange"]
+
+    B --> D["Undergraduate"]
+    B --> E["Graduate"]
+    B --> F["Exchange"]
+
     C --> G["📖 Modules"]
+
     G --> H["📕 Textbooks"]
     G --> I["🎬 Video Lectures"]
     G --> J["📝 Assignments"]
+
     B --> K["🔗 Enrollment"]
     C --> K
+
     K --> L["🧮 Grade Calculation"]
 ```
 
 </div>
 
-# 🧠 The Technology Behind the Campus
+---
 
-This project demonstrates important Object-Oriented Programming concepts.
+# 🧠 THE TECHNOLOGY BEHIND THE SYSTEM
 
-| OOP Concept | System Implementation |
+| OOP Concept | Implementation |
 |:---|:---|
-| Inheritance | Different student categories |
-| Abstraction | Student and Material abstract classes |
+| Inheritance | Student subclasses |
+| Abstraction | Abstract Student and Material classes |
 | Polymorphism | Different grade calculation methods |
 | Composition | Course contains Modules |
 | Aggregation | Module contains Materials |
-| Association | Student and Course connected through Enrollment |
+| Association | Student and Course through Enrollment |
 
-# 🛠️ Built With
+---
+
+# 🛠️ TECHNOLOGY STACK
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,vscode,git,github" />
+<img src="https://skillicons.dev/icons?i=java,vscode,git,github&perline=4" />
 
 </div>
 
 - Java
+- Java Collections Framework
 - ArrayList and List
-- LocalDate
+- LocalDate API
 - Object-Oriented Programming
 
-# 🚀 Run the University System
+---
+
+# 🚀 RUN THE PROJECT
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/wajidullahsafi994-ai/OOP-Assignment-3-Q1-University-Course-Management.git
+```
 
+### 2. Open the project
+
+```bash
 cd OOP-Assignment-3-Q1-University-Course-Management
+```
 
+### 3. Compile
+
+```bash
 javac Assignment3_Q1.java
+```
 
+### 4. Run
+
+```bash
 java Assignment3_Q1
 ```
 
-# 📁 Project Structure
+---
+
+# 📁 PROJECT STRUCTURE
 
 ```text
 🎓 University-Course-Management
 │
 ├── 📄 Assignment3_Q1.java
+│
+├── 📁 assets
+│   └── 🎞️ university-campus.gif
 │
 └── 📄 README.md
 ```
@@ -281,25 +313,31 @@ java Assignment3_Q1
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=140&section=footer&text=Building%20the%20Future%20of%20Education&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%"/>
+# 🌟 THE PEOPLE BEHIND THE CAMPUS
 
-### 👨‍💻 DEVELOPED BY
+<img src="https://img.shields.io/badge/DEVELOPED%20BY-WAJIDULLAH%20SAFI-2563EB?style=for-the-badge"/>
 
-# Wajidullah Safi
+### Wajidullah Safi
 
 **FA25-BCS-120**
 
 Computer Science Student  
 COMSATS University Islamabad
 
+<br>
+
 <a href="https://github.com/wajidullahsafi994-ai">
-<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br><br>
 
-⭐ **THANK YOU FOR VISITING OUR DIGITAL CAMPUS!**
+### 🎓 LEARN TOGETHER. BUILD TOGETHER. GROW TOGETHER.
 
-<sub>University Course Management System | Java OOP Assignment 3 — Question 1</sub>
+*University Course Management System*
+
+**Object-Oriented Programming — Assignment 3 | Question 1**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=120&section=footer"/>
 
 </div>
