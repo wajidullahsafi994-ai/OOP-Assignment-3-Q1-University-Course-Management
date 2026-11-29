@@ -32,7 +32,7 @@ This project demonstrates a simplified University Course Management System using
 <tr>
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Wajidullah&top=shortHairShortFlat&facialHair=beardLight&backgroundColor=b6e3f4" width="150"/>
+<img src="assets/characters/wajidullah.png" width="150" alt="Wajidullah Safi - Male Student"/>
 
 ### Wajidullah Safi
 
@@ -46,7 +46,7 @@ This project demonstrates a simplified University Course Management System using
 
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Faria&top=longHairStraight&facialHair=blank&backgroundColor=c0aede" width="150"/>
+<img src="assets/characters/faria.png" width="150" alt="Faria Khan - Female Student"/>
 
 ### Faria Khan
 
@@ -60,7 +60,7 @@ This project demonstrates a simplified University Course Management System using
 
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Aania&top=longHairCurvy&facialHair=blank&backgroundColor=d1d4f9" width="150"/>
+<img src="assets/characters/aania.png" width="150" alt="Aania Khan - Female Student"/>
 
 ### Aania Khan
 
@@ -148,6 +148,7 @@ This project demonstrates a simplified University Course Management System using
 Fundamental programming concepts.
 
 </td>
+
 <td width="33%" align="center">
 
 <img src="https://img.shields.io/badge/MODULE-02-7C3AED?style=for-the-badge"/>
@@ -157,6 +158,7 @@ Fundamental programming concepts.
 Understanding reusable code and dynamic behavior.
 
 </td>
+
 <td width="33%" align="center">
 
 <img src="https://img.shields.io/badge/MODULE-03-0891B2?style=for-the-badge"/>
@@ -186,6 +188,7 @@ Understanding object relationships.
 Books and author information.
 
 </td>
+
 <td align="center" width="33%">
 
 <h1>🎬</h1>
@@ -197,6 +200,7 @@ Books and author information.
 Video URLs and duration.
 
 </td>
+
 <td align="center" width="33%">
 
 <h1>📋</h1>
@@ -275,8 +279,13 @@ java Assignment3_Q1
 🎓 University-Course-Management
 │
 ├── 📄 Assignment3_Q1.java
+├── 📄 README.md
 │
-└── 📄 README.md
+└── 📁 assets
+    └── 📁 characters
+        ├── wajidullah.png
+        ├── faria.png
+        └── aania.png
 ```
 
 ---
@@ -291,7 +300,8 @@ java Assignment3_Q1
 
 **FA25-BCS-120**
 
-Computer Science Student  
+Computer Science Student
+
 COMSATS University Islamabad
 
 <a href="https://github.com/wajidullahsafi994-ai">
