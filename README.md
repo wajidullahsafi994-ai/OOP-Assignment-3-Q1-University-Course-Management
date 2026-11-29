@@ -1,419 +1,258 @@
-<div align="center">
+<div align="center"> <img src="assets/university-hero.gif" alt="Animated university campus with three computer science students" width="100%" />
 
-<img src="assets/university-hero.gif" alt="University Course Management System — Animated Campus Hero" width="100%" />
+UNIVERSITY MANAGEMENT SYSTEM
 
-<br />
-
-# UNIVERSITY MANAGEMENT SYSTEM
-
-### *Where Students, Technology & Education Meet.*
+Where Students, Technology & Education Meet.
 
 <p>
-  <img src="https://img.shields.io/badge/Language-Java-2563EB?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Course-CS301%20OOP-7C3AED?style=for-the-badge" alt="CS301 OOP" />
-  <img src="https://img.shields.io/badge/Assignment-03%20%E2%80%A2%20Q1-0891B2?style=for-the-badge" alt="Assignment 3 Question 1" />
+<img src="https://img.shields.io/badge/Java-OOP-2563EB?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java OOP" />
+  <img src="https://img.shields.io/badge/CS301-Object%20Oriented%20Programming-7C3AED?style=for-the-badge" alt="CS301" />
+  <img src="https://img.shields.io/badge/Assignment-3%20%E2%80%A2%20Question%201-0891B2?style=for-the-badge" alt="Assignment 3 Question 1" />
   <img src="https://img.shields.io/badge/Campus-COMSATS%20Islamabad-1E3A8A?style=for-the-badge" alt="COMSATS University Islamabad" />
-</p>
+</p> </div>
 
-</div>
 
----
+A compact Java demonstration of student hierarchies, course composition, learning materials, enrollment associations, and polymorphic grade calculation.
 
-## Welcome to Campus
 
-Step inside a modern digital university campus designed to bring **Object-Oriented Programming** to life. Rather than presenting software architecture as abstract code alone, the **University Course Management System** models how students, courses, structured modules, learning resources, and enrollment records work together across a connected academic environment.
 
-<div align="center">
-  <img src="assets/campus/campus.png" alt="Wajidullah Safi, Faria Khan, and Aania Khan walking together on campus" width="100%" />
-</div>
 
-<br />
+Welcome to Campus
 
-<table>
-  <tr>
-    <td align="center" width="33.33%">
-      <img src="assets/characters/wajidullah.png" alt="Wajidullah Safi" width="220" />
-      <br /><br />
-      <strong>Wajidullah Safi</strong>
-      <br />
-      <code>Undergraduate Student</code>
-      <br />
-      <strong>ID:</strong> <code>FA25-BCS-120</code>
-    </td>
-    <td align="center" width="33.33%">
-      <img src="assets/characters/faria.png" alt="Faria Khan" width="220" />
-      <br /><br />
-      <strong>Faria Khan</strong>
-      <br />
-      <code>Graduate Student</code>
-      <br />
-      <em>Example Student</em>
-    </td>
-    <td align="center" width="33.33%">
-      <img src="assets/characters/aania.png" alt="Aania Khan" width="220" />
-      <br /><br />
-      <strong>Aania Khan</strong>
-      <br />
-      <code>Exchange Student</code>
-      <br />
-      <em>Example Student</em>
-    </td>
-  </tr>
-</table>
-
-> **Note:** *Wajidullah Safi (`FA25-BCS-120`), Faria Khan, and Aania Khan appear in this README as illustrated example student objects demonstrating the system's academic hierarchy.*
-
----
-
-## University Dashboard
-
-> **Demonstration Data Notice:** The metrics below reflect the **sample objects instantiated in `Assignment3_Q1.java`** to demonstrate object relationships and polymorphic behavior—not live university records.
-
-<table>
-  <thead>
-    <tr>
-      <th align="center" width="20%">Student Objects</th>
-      <th align="center" width="20%">Active Courses</th>
-      <th align="center" width="20%">Course Modules</th>
-      <th align="center" width="20%">Learning Material Types</th>
-      <th align="center" width="20%">Enrollment Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <h2>3</h2>
-        <strong>Sample Students</strong>
-        <br />
-        <sub>Undergraduate, Graduate &amp; Exchange</sub>
-      </td>
-      <td align="center">
-        <h2>1</h2>
-        <strong>Core Course</strong>
-        <br />
-        <sub>CS301 — Object Oriented Programming</sub>
-      </td>
-      <td align="center">
-        <h2>3</h2>
-        <strong>Structured Modules</strong>
-        <br />
-        <sub>Composed within CS301</sub>
-      </td>
-      <td align="center">
-        <h2>3</h2>
-        <strong>Resource Subtypes</strong>
-        <br />
-        <sub>Textbook, VideoLecture &amp; Assignment</sub>
-      </td>
-      <td align="center">
-        <h2>3</h2>
-        <strong>Student–Course Links</strong>
-        <br />
-        <sub>Polymorphic Grade Evaluation</sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## Student Management
+This repository turns an Object-Oriented Programming assignment into a small digital campus. Assignment3_Q1.java models the people, courses, modules, materials, and enrollment links that make a university system feel connected—without pretending to be a live university portal.
 
 <div align="center">
-  <img src="assets/sections/student-portal.png" alt="Student Management Portal" width="100%" />
-</div>
-
-<br />
-
-The system models an abstract `Student` base class extended by three specialized student categories. Each subclass overrides the grade calculation contract to apply its own academic evaluation policy at runtime:
-
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="33.33%">Undergraduate Student</th>
-      <th align="left" width="33.33%">Graduate Student</th>
-      <th align="left" width="33.33%">Exchange Student</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <strong>Class:</strong> <code>UndergraduateStudent</code>
-        <br /><br />
-        <strong>Sample Object:</strong> Wajidullah Safi (<code>FA25-BCS-120</code>)
-        <br /><br />
-        <strong>Grading Method:</strong> Evaluates course performance using standard undergraduate coursework and examination weighting rules.
-      </td>
-      <td valign="top">
-        <strong>Class:</strong> <code>GraduateStudent</code>
-        <br /><br />
-        <strong>Sample Object:</strong> Faria Khan (<em>Example Student</em>)
-        <br /><br />
-        <strong>Grading Method:</strong> Applies stricter graduate-level evaluation thresholds and research/advanced assessment weighting.
-      </td>
-      <td valign="top">
-        <strong>Class:</strong> <code>ExchangeStudent</code>
-        <br /><br />
-        <strong>Sample Object:</strong> Aania Khan (<em>Example Student</em>)
-        <br /><br />
-        <strong>Grading Method:</strong> Computes visiting-student standing adapted for international credit transfer and pass/credit evaluation.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## Explore the Campus
-
-Take a visual tour across the four digital spaces where our computer science students collaborate, study, and build object-oriented software:
-
-<table>
+<img src="assets/characters/student-trio.png" alt="Wajidullah Safi, Faria Khan, and Aania Khan, illustrated example students" width="82%" />
+</div> <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/campus/campus.png" alt="Computer Science Department" width="100%" />
-      <br /><br />
-      <strong>1. Computer Science Department</strong>
-      <br />
-      The central academic hub where students begin their semester, register for <code>CS301</code>, and coordinate academic milestones.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/campus/computer-lab.png" alt="Computer Laboratory" width="100%" />
-      <br /><br />
-      <strong>2. Computer Laboratory</strong>
-      <br />
-      Equipped with modern workstations where students write, compile, and test Java classes in <code>Assignment3_Q1.java</code>.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/campus/library.png" alt="University Library" width="100%" />
-      <br /><br />
-      <strong>3. University Library</strong>
-      <br />
-      A quiet collaborative space where students review OOP textbooks, analyze class hierarchies, and prepare module deliverables.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/campus/classroom.png" alt="Lecture Room" width="100%" />
-      <br /><br />
-      <strong>4. Lecture Room</strong>
-      <br />
-      Interactive lecture hall where core concepts—from abstraction to composition and aggregation—are taught and demonstrated.
-    </td>
+    <td align="center" width="33%"><img src="assets/characters/wajidullah.png" alt="Illustrated Wajidullah Safi" width="190" />  
+<strong>Wajidullah Safi</strong>  
+<code>FA25-BCS-120</code>  
+<sub>Developer &amp; sample student object</sub></td>
+    <td align="center" width="33%"><img src="assets/characters/faria.png" alt="Illustrated Faria Khan" width="190" />  
+<strong>Faria Khan</strong>  
+<em>Example Student</em>  
+<sub>Fictional README character</sub></td>
+    <td align="center" width="33%"><img src="assets/characters/aania.png" alt="Illustrated Aania Khan" width="190" />  
+<strong>Aania Khan</strong>  
+<em>Example Student</em>  
+<sub>Fictional README character</sub></td>
   </tr>
 </table>
 
----
 
-## Course Management
+Illustration note: The three students are fictional visual examples for the README. They are not additional real university records and no biography or achievement is implied.
 
-<div align="center">
-  <img src="assets/sections/course-management.png" alt="Course Management Modules" width="100%" />
-</div>
 
-<br />
 
-### `CS301` — Object Oriented Programming
 
-Each `Course` owns a structured sequence of `Module` components via **Composition**, organizing the syllabus into three progressive learning units:
+University Dashboard
+
+
+Sample data notice: These counts describe the objects instantiated by the Java demonstration. They are not live university statistics or real student records.
 
 <table>
-  <thead>
-    <tr>
-      <th align="left" width="33.33%">Module 01</th>
-      <th align="left" width="33.33%">Module 02</th>
-      <th align="left" width="33.33%">Module 03</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <strong>Introduction to OOP</strong>
-        <br /><br />
-        Covers classes, objects, encapsulation, attributes, constructors, and clean domain modeling for real-world university entities.
-      </td>
-      <td valign="top">
-        <strong>Inheritance and Polymorphism</strong>
-        <br /><br />
-        Demonstrates base-to-subclass hierarchies (<code>Student</code> and <code>LearningMaterial</code>), method overriding, and dynamic dispatch.
-      </td>
-      <td valign="top">
-        <strong>Composition and Aggregation</strong>
-        <br /><br />
-        Contrasts strict lifecycle ownership (<code>Course</code> &rarr; <code>Module</code>) with shared independent references (<code>Module</code> &rarr; <code>LearningMaterial</code>).
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## Digital Learning Center
-
-<div align="center">
-  <img src="assets/sections/learning-center.png" alt="Digital Learning Center" width="100%" />
-</div>
-
-<br />
-
-Course modules aggregate specialized resources derived from the abstract `LearningMaterial` class, enabling unified handling of diverse academic content:
-
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="33.33%">Textbooks</th>
-      <th align="left" width="33.33%">Video Lectures</th>
-      <th align="left" width="33.33%">Assignments</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <strong>Class:</strong> <code>Textbook</code>
-        <br /><br />
-        Models foundational reading references, author/edition metadata, and structured chapter study guides attached to course modules.
-      </td>
-      <td valign="top">
-        <strong>Class:</strong> <code>VideoLecture</code>
-        <br /><br />
-        Represents recorded instructional sessions, topic walkthroughs, and playback duration metadata for self-paced student review.
-      </td>
-      <td valign="top">
-        <strong>Class:</strong> <code>Assignment</code>
-        <br /><br />
-        Encapsulates hands-on programming exercises, problem specifications, and graded coursework deliverables used in student evaluation.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## System Architecture
-
-```mermaid
-flowchart TD
-    US["University System"]
-
-    US --> SM["Student Management"]
-    SM --> UG["UndergraduateStudent"]
-    SM --> GR["GraduateStudent"]
-    SM --> EX["ExchangeStudent"]
-
-    US --> CM["Course Management (CS301)"]
-    CM --> MOD["Modules (3 Core Units)"]
-    MOD --> TB["Textbook"]
-    MOD --> VL["VideoLecture"]
-    MOD --> ASG["Assignment"]
-
-    STU["Student"] --> ENR["Enrollment"]
-    CRS["Course"] --> ENR
-    ENR --> GC["Polymorphic Grade Calculation"]
-
-    classDef primary fill:#1D4ED8,stroke:#1E3A8A,color:#FFFFFF,stroke-width:2px;
-    classDef secondary fill:#6D28D9,stroke:#4C1D95,color:#FFFFFF,stroke-width:2px;
-    classDef accent fill:#0891B2,stroke:#155E75,color:#FFFFFF,stroke-width:2px;
-    classDef leaf fill:#EFF6FF,stroke:#3B82F6,color:#1E3A8A,stroke-width:1.5px;
-
-    class US primary;
-    class SM,CM,ENR secondary;
-    class MOD,GC accent;
-    class UG,GR,EX,TB,VL,ASG,STU,CRS leaf;
-```
-
----
-
-## OOP Concepts Implemented
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>1. Inheritance</strong>
-      <br />
-      <code>UndergraduateStudent</code>, <code>GraduateStudent</code>, and <code>ExchangeStudent</code> extend <code>Student</code>; <code>Textbook</code>, <code>VideoLecture</code>, and <code>Assignment</code> extend <code>LearningMaterial</code> to reuse shared attributes and behaviors.
-    </td>
-    <td width="50%" valign="top">
-      <strong>2. Abstraction</strong>
-      <br />
-      Abstract parent classes (<code>Student</code> and <code>LearningMaterial</code>) define high-level templates and abstract evaluation/display methods while hiding subclass-specific implementation details.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>3. Polymorphism</strong>
-      <br />
-      Invoking grade calculation or resource display on base-type references dynamically dispatches to the overridden method of each concrete student or learning material subclass at runtime.
-    </td>
-    <td width="50%" valign="top">
-      <strong>4. Composition</strong>
-      <br />
-      <code>Course</code> (<code>CS301</code>) directly owns its <code>Module</code> instances; modules represent integral parts of the course syllabus whose lifecycle is bound to the parent course.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>5. Aggregation</strong>
-      <br />
-      <code>Module</code> references <code>LearningMaterial</code> objects (<code>Textbook</code>, <code>VideoLecture</code>, <code>Assignment</code>) that are created independently and can exist outside a single module.
-    </td>
-    <td width="50%" valign="top">
-      <strong>6. Association</strong>
-      <br />
-      <code>Enrollment</code> connects independent <code>Student</code> and <code>Course</code> objects, coordinating registration status and invoking polymorphic grade calculation for each enrolled student.
-    </td>
+<tr>
+    <td align="center" width="20%"><h2>3</h2><strong>Student objects</strong>  
+<sub>Graduate, exchange, undergraduate</sub></td>
+    <td align="center" width="20%"><h2>1</h2><strong>Course</strong>  
+<sub><code>CS301</code></sub></td>
+    <td align="center" width="20%"><h2>3</h2><strong>Modules</strong>  
+<sub>Course-owned units</sub></td>
+    <td align="center" width="20%"><h2>3</h2><strong>Material types</strong>  
+<sub>Textbook, video, assignment</sub></td>
+    <td align="center" width="20%"><h2>3</h2><strong>Enrollments</strong>  
+<sub>Student–course links</sub></td>
   </tr>
 </table>
 
----
 
-## Technologies
+
+
+Student Management
+
+<img src="assets/sections/student-portal.png" alt="Students collaborating in a computer laboratory" width="100%" />
+
+Student is an abstract base class. Each concrete subtype overrides calculate_grade(double coursework, double exam) with a different rule:
 
 <table>
-  <thead>
-    <tr>
-      <th align="center" width="25%">Java</th>
-      <th align="center" width="25%">VS Code</th>
-      <th align="center" width="25%">Git</th>
-      <th align="center" width="25%">GitHub</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">Core OOP implementation (<code>Assignment3_Q1.java</code>)</td>
-      <td align="center">Primary IDE for writing, debugging, and compiling Java code</td>
-      <td align="center">Distributed local version control and commit history</td>
-      <td align="center">Cloud repository hosting and visual documentation</td>
-    </tr>
-  </tbody>
+<tr>
+    <td valign="top" width="33%"><strong>Undergraduate Student</strong>  
+<code>UndergraduateStudent</code>  
+  
+Uses <strong>40% coursework + 60% exam</strong> and prints the weighted grade.</td>
+    <td valign="top" width="33%"><strong>Graduate Student</strong>  
+<code>GraduateStudent</code>  
+  
+Averages coursework and exam, then combines <strong>70% average + 30% thesis defense</strong>. The sample Wajidullah object uses thesis score <code>85</code>.</td>
+    <td valign="top" width="33%"><strong>Exchange Student</strong>  
+<code>ExchangeStudent</code>  
+  
+Averages coursework and exam and returns <strong>PASS</strong> when the average is at least <code>50</code>, otherwise <strong>FAIL</strong>.</td>
+  </tr>
 </table>
 
----
 
-## Run the Project
 
-Clone the repository, compile `Assignment3_Q1.java`, and run the demonstration from your terminal:
 
-```bash
-git clone [https://github.com/wajidullahsafi994-ai/OOP-Assignment-3-Q1-University-Course-Management.git](https://github.com/wajidullahsafi994-ai/OOP-Assignment-3-Q1-University-Course-Management.git)
+Explore the Campus
+
+<table>
+<tr>
+    <td width="50%" valign="top"><img src="assets/campus/campus.png" alt="University campus" width="100%" />  
+<strong>01 · Computer Science Department</strong>  
+<sub>The setting for the course and its student domain objects.</sub></td>
+    <td width="50%" valign="top"><img src="assets/campus/computer-lab.png" alt="Computer laboratory" width="100%" />  
+<strong>02 · Computer Laboratory</strong>  
+<sub>Where Java classes are compiled and the OOP demonstration runs.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/campus/library.png" alt="University library" width="100%" />  
+<strong>03 · University Library</strong>  
+<sub>A visual home for textbooks and independent study.</sub></td>
+    <td width="50%" valign="top"><img src="assets/campus/classroom.png" alt="Lecture room" width="100%" />  
+<strong>04 · Lecture Room</strong>  
+<sub>Where inheritance, polymorphism, composition, and aggregation are discussed.</sub></td>
+  </tr>
+</table>
+
+
+
+
+Course Management
+
+<img src="assets/sections/course-management.png" alt="Course management visual" width="100%" />
+
+CS301 — Object Oriented Programming
+
+The Course object owns a list of modules and validates that the course contains 3 to 5 modules. This demonstration creates three:
+
+<table>
+<tr>
+    <td valign="top" width="33%"><strong>Module 01</strong>  
+<code>Introduction to OOP</code>  
+  
+Introduces the domain model through classes, objects, constructors, and encapsulation.</td>
+    <td valign="top" width="33%"><strong>Module 02</strong>  
+<code>Inheritance and Polymorphism</code>  
+  
+Connects abstract base types to specialized student and material subclasses.</td>
+    <td valign="top" width="33%"><strong>Module 03</strong>  
+<code>Composition and Aggregation</code>  
+  
+Shows how courses own modules while modules reference material objects.</td>
+  </tr>
+</table>
+
+
+
+
+Digital Learning Center
+
+<img src="assets/sections/learning-center.png" alt="Digital learning center visual" width="100%" />
+
+Material is an abstract class with three concrete content types. Each implements display_content() differently:
+
+<table>
+<tr>
+    <td valign="top" width="33%"><strong>Textbooks</strong>  
+<code>Textbook</code>  
+  
+Stores a title and author. The sample title is <em>Object Oriented Programming</em> by James Gosling.</td>
+    <td valign="top" width="33%"><strong>Video Lectures</strong>  
+<code>VideoLecture</code>  
+  
+Stores a title, URL, and duration. The demonstration uses a 45-minute Java inheritance lecture.</td>
+    <td valign="top" width="33%"><strong>Assignments</strong>  
+<code>Assignment</code>  
+  
+Stores a title and deadline. The sample deadline is <code>2026-12-10</code>.</td>
+  </tr>
+</table>
+
+
+
+
+System Architecture
+
+mermaid
+
+Source
+
+
+
+
+
+
+OOP Concepts in the Code
+
+<table>
+<tr>
+    <td valign="top" width="50%"><strong>Inheritance</strong>  
+<code>UndergraduateStudent</code>, <code>GraduateStudent</code>, and <code>ExchangeStudent</code> extend <code>Student</code>. <code>Textbook</code>, <code>VideoLecture</code>, and <code>Assignment</code> extend <code>Material</code>.</td>
+    <td valign="top" width="50%"><strong>Abstraction</strong>  
+<code>Student</code> and <code>Material</code> declare shared state and abstract behavior without choosing every subtype's implementation.</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Polymorphism</strong>  
+The <code>Student[]</code> in <code>main</code> holds different subclasses; calling <code>calculate_grade</code> dispatches to the correct override at runtime. Material display works the same way.</td>
+    <td valign="top"><strong>Composition</strong>  
+<code>Course</code> owns its <code>Module</code> list and clears modules when <code>deleteCourse()</code> is called.</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Aggregation</strong>  
+<code>Module</code> stores <code>Material</code> references, allowing a module to work with multiple concrete resource types.</td>
+    <td valign="top"><strong>Association</strong>  
+<code>Enrollment</code> connects a <code>Student</code> and a <code>Course</code>, and its constructor registers the relationship with both sides.</td>
+  </tr>
+</table>
+
+
+
+
+Technologies
+
+<table>
+<tr>
+    <td align="center"><strong>Java</strong>  
+<sub>Classes, inheritance, abstract methods, collections, and <code>LocalDate</code></sub></td>
+    <td align="center"><strong>VS Code</strong>  
+<sub>Editing and project workspace</sub></td>
+    <td align="center"><strong>Git</strong>  
+<sub>Version control</sub></td>
+    <td align="center"><strong>GitHub</strong>  
+<sub>Repository and README presentation</sub></td>
+  </tr>
+</table>
+
+
+
+
+Run the Project
+
+Bash
+
+
+git clone https://github.com/wajidullahsafi994-ai/OOP-Assignment-3-Q1-University-Course-Management.git
 cd OOP-Assignment-3-Q1-University-Course-Management
 javac Assignment3_Q1.java
 java Assignment3_Q1
-```
 
----
 
-<div align="center">
 
-<img src="assets/graduation.gif" alt="Graduation Celebration — University Course Management System" width="100%" />
+The program prints enrollment details, lists the students in CS301, calculates grades through the three student subclasses, displays the three material types, and then runs the course deletion/composition test.
 
-<br />
 
-### Wajidullah Safi
-**`FA25-BCS-120`** • Computer Science Student  
-**COMSATS University Islamabad**
 
-<br />
 
-**"Learn Together. Build Together. Grow Together."**
+<div align="center"> <img src="assets/graduation.gif" alt="Graduation celebration outside the university" width="100%" />
+
+Wajidullah Safi
+
+FA25-BCS-120 · Computer Science Student
+COMSATS University Islamabad
+
+“Learn Together. Build Together. Grow Together.”
 
 </div>
+
