@@ -4,9 +4,7 @@
 
 <h3>🎓 THE SMART UNIVERSITY EXPERIENCE</h3>
 
-<p>
-A modern academic management system built using Java and Object-Oriented Programming.
-</p>
+<p>A modern academic management system built using Java and Object-Oriented Programming.</p>
 
 <img src="https://img.shields.io/badge/JAVA-EDUCATION-orange?style=for-the-badge&logo=openjdk"/>
 <img src="https://img.shields.io/badge/STATUS-ACADEMIC_PROJECT-blue?style=for-the-badge"/>
@@ -34,33 +32,41 @@ This project demonstrates a simplified University Course Management System using
 <tr>
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Wajidullah&backgroundColor=b6e3f4" width="120"/>
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Wajidullah&top=shortHairShortFlat&facialHair=beardLight&backgroundColor=b6e3f4" width="150"/>
 
 ### Wajidullah Safi
 
 `FA25-BCS-120`
 
+👨🏻‍💻 Male Student
+
 🎓 Graduate Student
 
 </td>
+
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=John&backgroundColor=c0aede" width="120"/>
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Faria&top=longHairStraight&facialHair=blank&backgroundColor=c0aede" width="150"/>
 
-### John
+### Faria Khan
 
 `E101`
+
+👩🏻‍💻 Female Student
 
 🌍 Exchange Student
 
 </td>
+
 <td align="center" width="33%">
 
-<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Ali&backgroundColor=d1d4f9" width="120"/>
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Aania&top=longHairCurvy&facialHair=blank&backgroundColor=d1d4f9" width="150"/>
 
-### Ali
+### Aania Khan
 
 `U101`
+
+👩🏻‍💻 Female Student
 
 🎒 Undergraduate Student
 
@@ -116,7 +122,7 @@ This project demonstrates a simplified University Course Management System using
 # 🎓 Student Management Portal
 
 | Student Type | Grade Calculation | Academic System |
-|:---|:---|:---|
+|---|---|---|
 | 🎒 Undergraduate | 40% Coursework + 60% Exam | Active |
 | 🎓 Graduate | Coursework + Exam + Thesis Defense | Active |
 | 🌍 Exchange | Pass / Fail | Active |
@@ -209,8 +215,6 @@ Assignment deadlines.
 
 # ⚙️ How Does the System Work?
 
-<div align="center">
-
 ```mermaid
 flowchart TD
     A["🏫 University System"] --> B["👨‍🎓 Student Management"]
@@ -227,14 +231,12 @@ flowchart TD
     K --> L["🧮 Grade Calculation"]
 ```
 
-</div>
-
 # 🧠 The Technology Behind the Campus
 
 This project demonstrates important Object-Oriented Programming concepts.
 
 | OOP Concept | System Implementation |
-|:---|:---|
+|---|---|
 | Inheritance | Different student categories |
 | Abstraction | Student and Material abstract classes |
 | Polymorphism | Different grade calculation methods |
@@ -246,7 +248,7 @@ This project demonstrates important Object-Oriented Programming concepts.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,vscode,git,github" />
+<img src="https://skillicons.dev/icons?i=java,vscode,git,github"/>
 
 </div>
 
