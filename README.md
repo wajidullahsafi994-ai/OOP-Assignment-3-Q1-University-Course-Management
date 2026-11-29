@@ -1,173 +1,223 @@
-# 🎓 University Course Management System
+<div align="center">
 
-### Object-Oriented Programming — Assignment 3 | Question 1
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=38BDF8&center=true&vcenter=true&width=750&lines=UNIVERSITY+MANAGEMENT+SYSTEM;Smart+Academic+Course+Management;Built+with+Java+%26+OOP" alt="Animated Project Title"/>
 
-A Java-based University Course Management System designed to demonstrate the practical implementation of core Object-Oriented Programming concepts, including **Inheritance, Abstraction, Polymorphism, Composition, and Aggregation**.
+  <p>
+    <strong>A Java-Based Academic Management System</strong>
+  </p>
 
----
+  <img src="https://img.shields.io/badge/Java-Programming-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OOP-Concepts-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Project-Academic-success?style=for-the-badge"/>
 
-## 👨‍💻 Student Information
+  <br><br>
 
-| Detail | Information |
-|---|---|
-| **Name** | Wajidullah Safi |
-| **Registration No.** | FA25-BCS-120 |
-| **Course** | Object-Oriented Programming |
-| **Assignment** | Assignment 3 — Question 1 |
-| **Language** | Java |
+  <h3>🎓 UNIVERSITY COURSE MANAGEMENT PORTAL</h3>
 
----
+  <p><i>Organizing Students. Managing Courses. Simplifying Academics.</i></p>
 
-## 🚀 Project Overview
+  ---
 
-The University Course Management System represents a simplified academic environment where students can enroll in courses, access learning materials, and receive grades based on their student categories.
+</div>
 
-The system uses Java classes and object relationships to represent real-world university operations while demonstrating important OOP principles.
+## 🖥️ SYSTEM OVERVIEW
 
-### ✨ Key Features
+<table>
+<tr>
+<td width="50%">
 
-- **Student Management:** Supports Undergraduate, Graduate, and Exchange Students.
-- **Course Management:** Creates courses and organizes them into modules.
-- **Learning Materials:** Supports textbooks, video lectures, and assignments.
-- **Enrollment System:** Connects students with courses through an Enrollment class.
-- **Grade Calculation:** Uses different grading methods for different student types.
-- **Course Deletion:** Demonstrates the removal of course modules and enrollment relationships.
+### 👨‍🎓 Student Management
 
----
+- Undergraduate Students
+- Graduate Students
+- Exchange Students
+- Student Information
+- Course Enrollment
 
-## 🧠 OOP Concepts Implemented
+</td>
+<td width="50%">
 
-| Concept | Implementation |
-|---|---|
-| **Inheritance** | Student subclasses inherit from the Student class. |
-| **Abstraction** | Student and Material are abstract classes. |
-| **Polymorphism** | Different student types implement their own `calculate_grade()` methods. |
-| **Composition** | A Course contains Module objects. |
-| **Aggregation** | Modules contain collections of Material objects. |
-| **Association** | Students and Courses are connected through Enrollment. |
-| **Method Overriding** | Subclasses provide their own implementations of inherited methods. |
+### 📚 Academic Management
 
----
+- Course Management
+- Module Organization
+- Learning Materials
+- Assignment Deadlines
+- Grade Calculation
 
-## 🏗️ Project Structure
+</td>
+</tr>
+</table>
+
+## 📊 ACADEMIC DASHBOARD
+
+<div align="center">
+
+| 📌 SYSTEM COMPONENT | 📈 CURRENT IMPLEMENTATION |
+|:---|:---:|
+| Student Categories | 3 |
+| Sample Students | 3 |
+| Courses | 1 |
+| Course Modules | 3 |
+| Learning Material Types | 3 |
+| Enrollment Relationships | Multiple |
+
+</div>
+
+## 👨‍🎓 STUDENT PORTAL
+
+<table>
+<tr>
+<th>Student Category</th>
+<th>Grading Method</th>
+<th>System Status</th>
+</tr>
+<tr>
+<td>🎓 Undergraduate</td>
+<td>Coursework + Exam</td>
+<td>Implemented</td>
+</tr>
+<tr>
+<td>🔬 Graduate</td>
+<td>Coursework + Exam + Thesis Defense</td>
+<td>Implemented</td>
+</tr>
+<tr>
+<td>🌍 Exchange</td>
+<td>Pass / Fail</td>
+<td>Implemented</td>
+</tr>
+</table>
+
+## 📖 COURSE MANAGEMENT
+
+<div align="center">
+
+### Object Oriented Programming — CS301
+
+| MODULE | LEARNING CONTENT |
+|:---|:---|
+| 📘 Module 01 | Introduction to OOP |
+| 🎥 Module 02 | Inheritance and Polymorphism |
+| 📝 Module 03 | Composition and Aggregation |
+
+</div>
+
+### 📂 Learning Materials
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+📘
+
+**Textbook**
+
+Author Information
+
+</td>
+<td align="center" width="33%">
+
+🎥
+
+**Video Lecture**
+
+Video URL & Duration
+
+</td>
+<td align="center" width="33%">
+
+📝
+
+**Assignment**
+
+Submission Deadline
+
+</td>
+</tr>
+</table>
+
+## ⚡ SYSTEM CAPABILITIES
+
+- 🔗 Student-to-Course Enrollment
+- 🔄 Bidirectional Object Relationships
+- 🧮 Different Grade Calculation Methods
+- 📚 Course Module Organization
+- 🎥 Multiple Learning Material Types
+- 🗑️ Course Deletion and Relationship Cleanup
+
+## 🧠 OBJECT-ORIENTED ARCHITECTURE
+
+<div align="center">
+
+| OOP CONCEPT | IMPLEMENTATION |
+|:---|:---|
+| Inheritance | Student → Undergraduate, Graduate, Exchange |
+| Abstraction | Abstract Student and Material classes |
+| Polymorphism | Overridden grade and material methods |
+| Composition | Course → Modules |
+| Aggregation | Module → Materials |
+| Association | Student ↔ Course through Enrollment |
+
+</div>
+
+## 🛠️ TECHNOLOGY STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,vscode,git,github&perline=4" alt="Technologies"/>
+
+</div>
+
+## ▶️ RUN THE SYSTEM
+
+```bash
+# Clone repository
+git clone https://github.com/wajidullahsafi994-ai/OOP-Assignment-3-Q1-University-Course-Management.git
+
+# Open project folder
+cd OOP-Assignment-3-Q1-University-Course-Management
+
+# Compile
+javac Assignment3_Q1.java
+
+# Run
+java Assignment3_Q1
+```
+
+## 📁 PROJECT STRUCTURE
 
 ```text
 University-Course-Management/
 │
 ├── Assignment3_Q1.java
+│
 └── README.md
 ```
 
----
+## 👨‍💻 DEVELOPER
 
-## 📚 Main Classes
+<div align="center">
 
-### 1. Student
-The abstract base class containing common student information and enrollment relationships.
+### Wajidullah Safi
 
-### 2. Student Types
-- UndergraduateStudent
-- GraduateStudent
-- ExchangeStudent
-
-Each student type calculates grades differently.
-
-### 3. Material
-An abstract class representing educational materials.
-
-Its implementations include:
-- Textbook
-- VideoLecture
-- Assignment
-
-### 4. Module
-Organizes multiple learning materials into separate course modules.
-
-### 5. Course
-Manages course information, modules, and enrolled students.
-
-### 6. Enrollment
-Connects students and courses while tracking enrollment dates, grades, and participation.
-
----
-
-## ⚙️ Technologies Used
-
-- **Java**
-- Java Collections Framework (`ArrayList`, `List`)
-- Java Time API (`LocalDate`)
-- Object-Oriented Programming
-
----
-
-## ▶️ How to Run
-
-Make sure Java JDK is installed on your computer.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/wajidullahsafi994-ai/OOP-Assignment-3-Q1-University-Course-Management.git
-```
-
-**2. Open the project folder**
-
-```bash
-cd OOP-Assignment-3-Q1-University-Course-Management
-```
-
-**3. Compile the Java file**
-
-```bash
-javac Assignment3_Q1.java
-```
-
-**4. Run the program**
-
-```bash
-java Assignment3_Q1
-```
-
----
-
-## 🧪 Demonstration
-
-The main method demonstrates:
-
-- Creating different types of students.
-- Creating a course with three modules.
-- Adding textbooks, video lectures, and assignments.
-- Enrolling multiple students in one course.
-- Displaying student and course relationships.
-- Calculating grades using runtime polymorphism.
-- Deleting a course and removing its module and enrollment relationships.
-
----
-
-## 🎯 Learning Objectives
-
-This project provides practical experience in:
-
-- Designing classes and objects.
-- Understanding inheritance and abstraction.
-- Implementing runtime polymorphism.
-- Modeling real-world relationships between objects.
-- Working with Java collections.
-- Managing object relationships through composition and aggregation.
-
----
-
-## 👨‍💻 Author
-
-**Wajidullah Safi**
+**FA25-BCS-120**
 
 Computer Science Student  
 COMSATS University Islamabad
 
+<a href="https://github.com/wajidullahsafi994-ai">
+  <img src="https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br><br>
+
 ---
 
-### ⭐ Academic Project
+**UNIVERSITY COURSE MANAGEMENT SYSTEM**
 
-Developed as part of the Object-Oriented Programming coursework.
+<i>Designed to demonstrate the power of Object-Oriented Programming in Java.</i>
 
-**Learn by building. Understand by implementing.**
+⭐ Thanks for visiting this project!
+
+</div>
