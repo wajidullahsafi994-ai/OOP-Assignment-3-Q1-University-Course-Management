@@ -32,7 +32,8 @@ This project demonstrates a simplified University Course Management System using
 <tr>
 <td align="center" width="33%">
 
-<img src="assets/characters/wajidullah.png" width="150" alt="Wajidullah Safi - Male Student"/>
+<img src="![Uploading Gemini_Generated_Image_3hufpb3hufpb3huf.jpeg…]()
+"/>
 
 ### Wajidullah Safi
 
