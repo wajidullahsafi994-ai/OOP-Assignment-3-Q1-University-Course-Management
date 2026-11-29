@@ -6,9 +6,7 @@
 
 ### Object-Oriented Programming — Assignment 3, Question 1
 
-A simple Java-based university management system demonstrating important Object-Oriented Programming concepts.
-
-<br>
+A Java-based university management system demonstrating important Object-Oriented Programming concepts.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![OOP](https://img.shields.io/badge/Object--Oriented-Programming-blue?style=for-the-badge)
@@ -21,7 +19,7 @@ A simple Java-based university management system demonstrating important Object-
 
 ## 🏫 Welcome to Our Campus
 
-Welcome to our **University Course Management System**!
+Welcome to our **University Course Management System!**
 
 This project represents a simplified university environment where students, courses, modules, and academic materials are organized through a Java-based application.
 
@@ -31,15 +29,57 @@ The project was developed as part of our Object-Oriented Programming assignment 
 
 ## 👨‍🎓 Meet Our Computer Science Students
 
-Three students are represented in our university system.
-
 <div align="center">
 
-| 👨🏻‍💻 Wajidullah Safi | 👩🏻‍💻 Faria Khan | 👩🏼‍💻 Aania Khan |
-|:---:|:---:|:---:|
-| **Male Student** | **Female Student** | **Female Student** |
-| Computer Science | Computer Science | Computer Science |
-| COMSATS University | COMSATS University | COMSATS University |
+<table>
+<tr>
+<td align="center" width="33%">
+
+<img src="./assets/characters/wajidullah.png" width="150" alt="Wajidullah Safi"/>
+
+### Wajidullah Safi
+
+👨🏻‍💻
+
+**Male Student**
+
+Computer Science
+
+COMSATS University
+
+</td>
+<td align="center" width="33%">
+
+<img src="./assets/characters/faria.png" width="150" alt="Faria Khan"/>
+
+### Faria Khan
+
+👩🏻‍💻
+
+**Female Student**
+
+Computer Science
+
+COMSATS University
+
+</td>
+<td align="center" width="33%">
+
+<img src="./assets/characters/aania.png" width="150" alt="Aania Khan"/>
+
+### Aania Khan
+
+👩🏼‍💻
+
+**Female Student**
+
+Computer Science
+
+COMSATS University
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -87,8 +127,6 @@ Our example course contains three important modules:
 
 ## 💻 Digital Learning Center
 
-Students can explore different types of academic learning materials.
-
 | Material | Description |
 |:---|:---|
 | 📘 Textbooks | Digital academic books |
@@ -98,8 +136,6 @@ Students can explore different types of academic learning materials.
 ---
 
 ## 🔄 University System Workflow
-
-The following diagram illustrates the basic structure of the university management system.
 
 ```mermaid
 flowchart TD
@@ -128,8 +164,6 @@ flowchart TD
 ---
 
 ## 🧠 Object-Oriented Programming Concepts
-
-This project demonstrates the following OOP concepts:
 
 | Concept | Explanation |
 |:---|:---|
@@ -192,6 +226,12 @@ java Assignment3_Q1
 ```text
 OOP-Assignment-3-Q1-University-Course-Management/
 │
+├── assets/
+│   └── characters/
+│       ├── wajidullah.png
+│       ├── faria.png
+│       └── aania.png
+│
 ├── Assignment3_Q1.java
 │
 └── README.md
@@ -218,8 +258,6 @@ OOP-Assignment-3-Q1-University-Course-Management/
 ### 🌟 Thank You for Visiting Our Project!
 
 **Learning • Coding • Building the Future**
-
-<br>
 
 Created with ❤️ by **Wajidullah Safi**
 
