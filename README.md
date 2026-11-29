@@ -1,125 +1,305 @@
 <div align="center">
-  <img src="assets/campus/campus.svg" alt="Illustrated university campus with three computer science students" width="100%" />
-  <h1>UNIVERSITY MANAGEMENT SYSTEM</h1>
-  <h3>Where Students, Technology &amp; Education Meet.</h3>
-  <p>A Java OOP demonstration of student types, course structure, learning materials and enrollment relationships.</p>
-  <p>
-    <img src="https://img.shields.io/badge/Java-Object--Oriented-6B5BCE?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-    <img src="https://img.shields.io/badge/Assignment-3-2686C8?style=for-the-badge" alt="Assignment 3" />
-    <img src="https://img.shields.io/badge/Build-Javac-159D91?style=for-the-badge" alt="Javac" />
-  </p>
-  <p><a href="#welcome-to-campus">Explore Campus</a> &nbsp;·&nbsp; <a href="#system-architecture">Architecture</a> &nbsp;·&nbsp; <a href="#run-the-project">Run the Project</a></p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=32&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=UNIVERSITY+MANAGEMENT+SYSTEM;WELCOME+TO+THE+STUDENT+PORTAL;POWERED+BY+JAVA+%26+OOP" width="100%"/>
+
+<h3>🎓 THE SMART UNIVERSITY EXPERIENCE</h3>
+
+<p>
+A modern academic management system built using Java and Object-Oriented Programming.
+</p>
+
+<img src="https://img.shields.io/badge/JAVA-EDUCATION-orange?style=for-the-badge&logo=openjdk"/>
+<img src="https://img.shields.io/badge/STATUS-ACADEMIC_PROJECT-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OOP-IMPLEMENTED-purple?style=for-the-badge"/>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:7C3AED,100:06B6D4&height=5&section=header" width="100%"/>
+
 </div>
+
+# 🏫 Welcome to Campus
+
+Imagine a digital campus where students, courses, learning materials, and academic activities come together in one system.
+
+This project demonstrates a simplified University Course Management System using Java.
+
 ---
-🏛️ Welcome to Campus
-Welcome to a small digital university built to demonstrate how object-oriented programming can model an academic environment. Follow three illustrated example students as they explore a course, its modules, learning resources and enrollment relationships. This is a console-based Java assignment, not a live student portal or production university platform.
+
+# 👨‍💻 Meet Our Computer Science Students
+
+<div align="center">
+
 <table>
-  <tr>
-    <td align="center" width="33%"><img src="assets/characters/wajidullah.svg" width="180" alt="Illustration of Wajidullah"/><br/><strong>Wajidullah Safi</strong><br/>Developer · Example student object<br/><code>FA25-BCS-120</code></td>
-    <td align="center" width="33%"><img src="assets/characters/faria.svg" width="180" alt="Illustration of Faria Khan"/><br/><strong>Faria Khan</strong><br/>Example student character</td>
-    <td align="center" width="33%"><img src="assets/characters/aania.svg" width="180" alt="Illustration of Aania Khan"/><br/><strong>Aania Khan</strong><br/>Example student character</td>
-  </tr>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Wajidullah&backgroundColor=b6e3f4" width="120"/>
+
+### Wajidullah Safi
+
+`FA25-BCS-120`
+
+🎓 Graduate Student
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=John&backgroundColor=c0aede" width="120"/>
+
+### John
+
+`E101`
+
+🌍 Exchange Student
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Ali&backgroundColor=d1d4f9" width="120"/>
+
+### Ali
+
+`U101`
+
+🎒 Undergraduate Student
+
+</td>
+</tr>
 </table>
-> **Illustration note:** Faria and Aania are fictional README characters only; they are not instantiated in the Java demonstration. The actual sample program creates Wajidullah as a `GraduateStudent`, plus John as an `ExchangeStudent` and Ali as an `UndergraduateStudent`. No personal biographies or achievements are implied.
-📊 University Dashboard
-The following snapshot describes the objects created in `main()`—not real university records, live statistics or a functioning dashboard.
+
+</div>
+
+---
+
+# 📊 University Dashboard
+
+<div align="center">
+
 <table>
-  <tr>
-    <td align="center"><h2>3</h2><strong>Student objects</strong><br/><sub>One per student subtype</sub></td>
-    <td align="center"><h2>1</h2><strong>Course</strong><br/><sub>CS301</sub></td>
-    <td align="center"><h2>3</h2><strong>Modules</strong><br/><sub>Owned by the course</sub></td>
-    <td align="center"><h2>3</h2><strong>Material objects</strong><br/><sub>Three concrete types</sub></td>
-    <td align="center"><h2>3</h2><strong>Enrollments</strong><br/><sub>Student–course links</sub></td>
-  </tr>
+<tr>
+<td align="center" width="25%">
+
+<h1>👨‍🎓 03</h1>
+
+**Students**
+
+</td>
+<td align="center" width="25%">
+
+<h1>📚 01</h1>
+
+**Course**
+
+</td>
+<td align="center" width="25%">
+
+<h1>📖 03</h1>
+
+**Modules**
+
+</td>
+<td align="center" width="25%">
+
+<h1>📝 03</h1>
+
+**Material Types**
+
+</td>
+</tr>
 </table>
-Sample object	Java type	Role in the demonstration
-Wajidullah Safi (`FA25-BCS-120`)	`GraduateStudent`	Graduate grading example; thesis defense score is 85
-John (`E101`)	`ExchangeStudent`	Pass/fail grading example
-Ali (`U101`)	`UndergraduateStudent`	Weighted grading example
-🎓 Student Management
-`Student` is an abstract base class. Each student subtype implements `calculate_grade(coursework, exam)` with its own grading rule.
+
+<sub>Sample records created in the Java main method.</sub>
+
+</div>
+
+# 🎓 Student Management Portal
+
+| Student Type | Grade Calculation | Academic System |
+|:---|:---|:---|
+| 🎒 Undergraduate | 40% Coursework + 60% Exam | Active |
+| 🎓 Graduate | Coursework + Exam + Thesis Defense | Active |
+| 🌍 Exchange | Pass / Fail | Active |
+
+# 📚 Explore Your Courses
+
+<div align="center">
+
+## 💻 CS301 — Object Oriented Programming
+
+`COURSE MANAGEMENT PORTAL`
+
+</div>
+
 <table>
-  <tr><th>Student category</th><th>Implementation</th><th>Grading behaviour</th></tr>
-  <tr><td><strong>Undergraduate</strong></td><td><code>UndergraduateStudent</code></td><td>40% coursework + 60% exam.</td></tr>
-  <tr><td><strong>Graduate</strong></td><td><code>GraduateStudent</code></td><td>First averages coursework and exam; then uses 70% of that average + 30% thesis defense.</td></tr>
-  <tr><td><strong>Exchange</strong></td><td><code>ExchangeStudent</code></td><td>Averages coursework and exam; returns PASS at 50 or above, otherwise FAIL.</td></tr>
+<tr>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/MODULE-01-2563EB?style=for-the-badge"/>
+
+### 📘 Introduction to OOP
+
+Fundamental programming concepts.
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/MODULE-02-7C3AED?style=for-the-badge"/>
+
+### 🔄 Inheritance & Polymorphism
+
+Understanding reusable code and dynamic behavior.
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/MODULE-03-0891B2?style=for-the-badge"/>
+
+### 🧩 Composition & Aggregation
+
+Understanding object relationships.
+
+</td>
+</tr>
 </table>
-🧭 Explore the Campus
+
+# 🧑‍🏫 Digital Learning Center
+
+<div align="center">
+
 <table>
-  <tr>
-    <td align="center" width="50%"><h3>💻 Computer Science Department</h3><p>Home of the course and its academic domain objects.</p></td>
-    <td align="center" width="50%"><h3>🧪 Computer Laboratory</h3><p>The setting for compiling and running the Java demonstration.</p></td>
-  </tr>
-  <tr>
-    <td align="center"><h3>📚 University Library</h3><p>A visual stop for textbook-based independent learning.</p></td>
-    <td align="center"><h3>🏫 Lecture Room</h3><p>Where the concepts behind the object model are explored.</p></td>
-  </tr>
+<tr>
+<td align="center" width="33%">
+
+<h1>📕</h1>
+
+### Textbooks
+
+**Learning Resources**
+
+Books and author information.
+
+</td>
+<td align="center" width="33%">
+
+<h1>🎬</h1>
+
+### Video Lectures
+
+**Visual Learning**
+
+Video URLs and duration.
+
+</td>
+<td align="center" width="33%">
+
+<h1>📋</h1>
+
+### Assignments
+
+**Student Activities**
+
+Assignment deadlines.
+
+</td>
+</tr>
 </table>
-📘 Course Management
-CS301 — Object Oriented Programming
-The sample `Course` contains three `Module` objects. `addModule()` allows at most five modules, while `validateModules()` requires between three and five.
-<table>
-  <tr>
-    <td width="33%"><h3>01 · Foundations</h3><strong>Introduction to OOP</strong><p>Introduces classes, objects, constructors and encapsulation as the foundation of the model.</p></td>
-    <td width="33%"><h3>02 · Reuse</h3><strong>Inheritance and Polymorphism</strong><p>Shows specialized student and learning-material classes extending abstract parent classes.</p></td>
-    <td width="33%"><h3>03 · Relationships</h3><strong>Composition and Aggregation</strong><p>Demonstrates course ownership of modules and modules holding material references.</p></td>
-  </tr>
-</table>
-🖥️ Digital Learning Center
-`Material` is an abstract class. Each concrete material type provides its own `display_content()` implementation.
-Learning material	Java class	What the sample stores/displays
-📖 Textbook	`Textbook`	Title and author. Sample: Object Oriented Programming by James Gosling.
-▶️ Video lecture	`VideoLecture`	Title, URL and duration. Sample duration: 45 minutes.
-📝 Assignment	`Assignment`	Title and `LocalDate` deadline. Sample deadline: `2026-12-10`.
-🧩 System Architecture
+
+</div>
+
+# ⚙️ How Does the System Work?
+
+<div align="center">
+
 ```mermaid
 flowchart TD
-    U[University System]
-    U --> SM[Student Management]
-    SM --> UG[UndergraduateStudent]
-    SM --> GR[GraduateStudent]
-    SM --> EX[ExchangeStudent]
-    U --> CM[Course Management]
-    CM --> C[Course: CS301]
-    C --> M[Modules]
-    M --> T[Textbook]
-    M --> V[VideoLecture]
-    M --> A[Assignment]
-    S[Student] --> E[Enrollment]
-    C --> E
-    E --> G[Student-specific grade calculation]
+    A["🏫 University System"] --> B["👨‍🎓 Student Management"]
+    A --> C["📚 Course Management"]
+    B --> D["🎓 Undergraduate"]
+    B --> E["🔬 Graduate"]
+    B --> F["🌍 Exchange"]
+    C --> G["📖 Modules"]
+    G --> H["📕 Textbooks"]
+    G --> I["🎬 Video Lectures"]
+    G --> J["📝 Assignments"]
+    B --> K["🔗 Enrollment"]
+    C --> K
+    K --> L["🧮 Grade Calculation"]
 ```
-🧠 Object-Oriented Concepts in the Code
-<table>
-  <tr><th>Concept</th><th>Where it appears</th><th>How the implementation demonstrates it</th></tr>
-  <tr><td><strong>Inheritance</strong></td><td><code>Student</code> → three student subclasses; <code>Material</code> → three material subclasses</td><td>Concrete classes extend shared abstract parent classes.</td></tr>
-  <tr><td><strong>Abstraction</strong></td><td><code>Student</code>, <code>Material</code></td><td>Both are abstract classes that declare abstract behaviour: <code>calculate_grade()</code> and <code>display_content()</code>.</td></tr>
-  <tr><td><strong>Polymorphism</strong></td><td><code>Student[]</code> in <code>main()</code>; <code>List&lt;Material&gt;</code> in <code>Module</code></td><td>Calls to overridden methods dispatch to the concrete object's implementation at runtime.</td></tr>
-  <tr><td><strong>Composition</strong></td><td><code>Course</code> → <code>Module</code></td><td>The course maintains its module list; <code>deleteCourse()</code> clears that list as part of the composition demonstration.</td></tr>
-  <tr><td><strong>Aggregation</strong></td><td><code>Module</code> → <code>Material</code></td><td>A module stores references to material objects through a <code>List&lt;Material&gt;</code>.</td></tr>
-  <tr><td><strong>Association</strong></td><td><code>Enrollment</code> ↔ <code>Student</code> and <code>Course</code></td><td>An enrollment references one student and one course; its constructor registers the enrollment with both objects.</td></tr>
-</table>
-🛠️ Technologies
-Technology	Purpose in this repository
-☕ Java	Classes, abstract methods, inheritance, collections and `LocalDate`
-Visual Studio Code	Code editor and development workspace
-Git	Version control
-GitHub	Source-code hosting and project presentation
-▶️ Run the Project
-Prerequisite: Install a JDK and ensure `java` and `javac` are available in your terminal.
+
+</div>
+
+# 🧠 The Technology Behind the Campus
+
+This project demonstrates important Object-Oriented Programming concepts.
+
+| OOP Concept | System Implementation |
+|:---|:---|
+| Inheritance | Different student categories |
+| Abstraction | Student and Material abstract classes |
+| Polymorphism | Different grade calculation methods |
+| Composition | Course contains Modules |
+| Aggregation | Module contains Materials |
+| Association | Student and Course connected through Enrollment |
+
+# 🛠️ Built With
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,vscode,git,github" />
+
+</div>
+
+- Java
+- ArrayList and List
+- LocalDate
+- Object-Oriented Programming
+
+# 🚀 Run the University System
+
 ```bash
 git clone https://github.com/wajidullahsafi994-ai/OOP-Assignment-3-Q1-University-Course-Management.git
+
 cd OOP-Assignment-3-Q1-University-Course-Management
+
 javac Assignment3_Q1.java
+
 java Assignment3_Q1
 ```
-The program creates the sample course, modules, materials, three student objects and three enrollment relationships. It prints enrollment and course details, invokes each student grading implementation, displays course materials, and finally runs the course deletion/composition demonstration.
-🎓 The Story Continues
-<div align="center">
-  <h2>Wajidullah Safi</h2>
-  <p><strong>FA25-BCS-120</strong><br/>Computer Science Student<br/>COMSATS University Islamabad</p>
-  <p><em>“Learn Together. Build Together. Grow Together.”</em></p>
-  <p><sub>Object-Oriented Programming · Assignment 3 · Question 1</sub></p>
-</div>
+
+# 📁 Project Structure
+
+```text
+🎓 University-Course-Management
+│
+├── 📄 Assignment3_Q1.java
+│
+└── 📄 README.md
+```
+
 ---
-<div align="center"><sub>Designed as a visual README for a Java learning project. The illustrations are decorative; the executable functionality is defined by <code>Assignment3_Q1.java</code>.</sub></div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=140&section=footer&text=Building%20the%20Future%20of%20Education&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%"/>
+
+### 👨‍💻 DEVELOPED BY
+
+# Wajidullah Safi
+
+**FA25-BCS-120**
+
+Computer Science Student  
+COMSATS University Islamabad
+
+<a href="https://github.com/wajidullahsafi994-ai">
+<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br><br>
+
+⭐ **THANK YOU FOR VISITING OUR DIGITAL CAMPUS!**
+
+<sub>University Course Management System | Java OOP Assignment 3 — Question 1</sub>
+
+</div>
