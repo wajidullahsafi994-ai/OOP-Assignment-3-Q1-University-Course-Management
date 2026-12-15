@@ -130,7 +130,6 @@ practical university management solution.
 
 <td align="center" width="33%">
 
-<img src="assets/characters/wajidullah.png" width="180" alt="Wajidullah Safi"/>
 
 <br><br>
 
@@ -152,7 +151,6 @@ practical university management solution.
 
 <td align="center" width="33%">
 
-<img src="assets/characters/faria.png" width="180" alt="Faria Khan"/>
 
 <br><br>
 
@@ -173,8 +171,6 @@ practical university management solution.
 </td>
 
 <td align="center" width="33%">
-
-<img src="assets/characters/aania.png" width="180" alt="Aania Khan"/>
 
 <br><br>
 
